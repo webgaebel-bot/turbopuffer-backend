@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "description": "Heavy thunderstorm with rumbling thunder in an open field",
+    "tags": ["nature", "scary", "loud", "storm", "thunder"]
+  },
+  {
+    "id": 2,
+    "description": "Calm ocean waves gently crashing on a sandy beach at sunset",
+    "tags": ["nature", "relaxing", "peaceful", "ocean", "waves"]
+  },
+  {
+    "id": 3,
+    "description": "Dark suspenseful music with deep bass and eerie synth tones",
+    "tags": ["music", "scary", "dark", "suspense", "tension"]
+  },
+  {
+    "id": 4,
+    "description": "Old film style music with vinyl crackle and vintage piano",
+    "tags": ["music", "vintage", "film", "nostalgic", "piano"]
+  },
+  {
+    "id": 5,
+    "description": "Action-packed battle music with intense drums and orchestral brass",
+    "tags": ["music", "action", "intense", "drums", "epic"]
+  },
+  {
+    "id": 6,
+    "description": "Birds chirping in a peaceful forest with rustling leaves",
+    "tags": ["nature", "birds", "peaceful", "forest", "morning"]
+  },
+  {
+    "id": 7,
+    "description": "Creepy footsteps in an abandoned haunted house",
+    "tags": ["scary", "horror", "footsteps", "eerie", "haunted"]
+  },
+  {
+    "id": 8,
+    "description": "Upbeat happy pop music with bright synth and catchy melody",
+    "tags": ["music", "happy", "pop", "upbeat", "energetic"]
+  },
+  {
+    "id": 9,
+    "description": "Rain falling on rooftops with distant city sounds",
+    "tags": ["nature", "rain", "urban", "cozy", "ambient"]
+  },
+  {
+    "id": 10,
+    "description": "Sci-fi laser beam sounds and futuristic technology effects",
+    "tags": ["sci-fi", "laser", "technology", "futuristic", "effects"]
+  },
+  {
+    "id": 11,
+    "description": "Medieval castle atmosphere with crackling fire and wind",
+    "tags": ["fantasy", "medieval", "fire", "castle", "wind"]
+  },
+  {
+    "id": 12,
+    "description": "Heartbeat sound with medical monitor beeping",
+    "tags": ["medical", "heartbeat", "monitor", "tension", "scary"]
+  },
+  {
+    "id": 13,
+    "description": "Jungle rainforest with exotic birds and monkey sounds",
+    "tags": ["nature", "jungle", "birds", "tropical", "wildlife"]
+  },
+  {
+    "id": 14,
+    "description": "Epic orchestral soundtrack with choir and strings",
+    "tags": ["music", "epic", "orchestral", "choir", "dramatic"]
+  },
+  {
+    "id": 15,
+    "description": "Clock ticking in a quiet abandoned room",
+    "tags": ["ambient", "clock", "quiet", "tension", "eerie"]
+  },
+  {
+    "id": 16,
+    "description": "Explosion sound effect with debris and rumble",
+    "tags": ["effects", "explosion", "action", "loud", "dramatic"]
+  },
+  {
+    "id": 17,
+    "description": "Jazz music with smooth saxophone and piano trio",
+    "tags": ["music", "jazz", "smooth", "saxophone", "relaxing"]
+  },
+  {
+    "id": 18,
+    "description": "Whispers in a dark corridor with distant cries",
+    "tags": ["scary", "whispers", "horror", "dark", "eerie"]
+  },
+  {
+    "id": 19,
+    "description": "Electronic dance music with heavy bass drops",
+    "tags": ["music", "electronic", "dance", "bass", "energetic"]
+  },
+  {
+    "id": 20,
+    "description": "Wind howling through a mountain pass in winter",
+    "tags": ["nature", "wind", "mountain", "winter", "dramatic"]
+  }
+]
